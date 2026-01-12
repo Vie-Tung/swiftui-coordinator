@@ -1,0 +1,70 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "c062933d6d59773ab2287ae1fe43b38f34d3f84679d0f11c7a419d2fa4c485c3"
+    }
+  ],
+  "containerPath" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphoneos",
+      "sdk" : "iphoneos26.1",
+      "sdkVariant" : "iphoneos",
+      "supportedArchitectures" : [
+        "armv4t",
+        "armv5",
+        "armv6",
+        "armv7",
+        "armv7f",
+        "armv7s",
+        "armv7k",
+        "arm64",
+        "arm64e"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Products",
+      "derivedDataPath" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

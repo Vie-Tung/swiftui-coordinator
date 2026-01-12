@@ -1,0 +1,16 @@
+{
+  "source": "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Hello, world!",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 17
+        }
+      }
+    ]
+  },
+  "version": 1
+}

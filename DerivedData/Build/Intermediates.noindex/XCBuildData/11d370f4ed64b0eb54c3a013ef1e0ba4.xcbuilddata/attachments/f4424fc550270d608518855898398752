@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUI-primary.dia",
+    "emit-module-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUI-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUI-primary-emit-module.dia",
+    "pch" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUI-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUI-primary.swiftdeps"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/AppPages/AppPages.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/AppPages.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/AppPages.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/AppPages.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/AppPages.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/AppPages.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/AppPages.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/AppPages.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/AppPages~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/ContentView.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/Coordinator.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/Coordinator.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/Coordinator.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/Coordinator.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/Coordinator.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/Coordinator.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/Coordinator.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/Coordinator.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/Coordinator~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/CoordinatorView/CoordinatorView.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/CoordinatorView.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/CoordinatorView.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/CoordinatorView.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/CoordinatorView.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/CoordinatorView.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/CoordinatorView.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/CoordinatorView.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/CoordinatorView~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/ForgotPasswordView/ForgotPasswordView.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ForgotPasswordView.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ForgotPasswordView.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ForgotPasswordView.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ForgotPasswordView.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ForgotPasswordView.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ForgotPasswordView.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ForgotPasswordView.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/ForgotPasswordView~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/LoginView/LoginView.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/LoginView.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/LoginView.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/LoginView.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/LoginView.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/LoginView.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/LoginView.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/LoginView.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/LoginView~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/SignupView/SignupVIew.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/SignupVIew.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/SignupVIew.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/SignupVIew.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/SignupVIew.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/SignupVIew.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/SignupVIew.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/SignupVIew.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/SignupVIew~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/WalkthoughView/WalkthroughView.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/WalkthroughView.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/WalkthroughView.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/WalkthroughView.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/WalkthroughView.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/WalkthroughView.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/WalkthroughView.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/WalkthroughView.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/WalkthroughView~partial.swiftmodule"
+  },
+  "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/coordinatorSwiftUI/coordinatorSwiftUIApp.swift" : {
+    "const-values" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUIApp.swiftconstvalues",
+    "dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUIApp.d",
+    "diagnostics" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUIApp.dia",
+    "index-unit-output-path" : "/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUIApp.o",
+    "llvm-bc" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUIApp.bc",
+    "object" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUIApp.o",
+    "swift-dependencies" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUIApp.swiftdeps",
+    "swiftmodule" : "/Users/tungviet/Documents/Dev/coordinatorSwiftUI/DerivedData/Build/Intermediates.noindex/coordinatorSwiftUI.build/Debug-iphoneos/coordinatorSwiftUI.build/Objects-normal/arm64/coordinatorSwiftUIApp~partial.swiftmodule"
+  }
+}
